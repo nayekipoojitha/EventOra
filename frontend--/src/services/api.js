@@ -1,6 +1,6 @@
 import axios from "axios";
 const api  =axios.create({
-    baseURL:"https://eventora-backend-r34n.onrender.com"
+    baseURL:"https://eventora-backend-r34n.onrender.com/api"
 });
 api.interceptors.request.use((config)=>{
     const token = localStorage.getItem("token");
