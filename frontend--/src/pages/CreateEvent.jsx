@@ -24,6 +24,12 @@ function CreateEvent() {
             });
 
             alert(response.data.message);
+            setTitle("");
+            setDescription("");
+            setDate("");
+            setVenue("");
+            setPrice("");
+            setTotalSeats("");
         } catch (error) {
             alert(error.response?.data?.message || "Event creation failed");
         }
