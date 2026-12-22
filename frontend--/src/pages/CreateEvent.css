@@ -1,0 +1,70 @@
+
+.create-event-container {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #f3f4f6;
+}
+
+.create-event-card {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.create-event-card h2 {
+    color: #1e1b4b;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.create-event-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.create-event-form input,
+.create-event-form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.create-event-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.create-event-form input:focus,
+.create-event-form textarea:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.create-event-form button {
+    padding: 13px;
+    background: #1e1b4b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.create-event-form button:hover {
+    background: #3730a3;
+}

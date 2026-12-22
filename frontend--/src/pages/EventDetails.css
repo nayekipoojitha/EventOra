@@ -1,0 +1,94 @@
+.event-details-container {
+    min-height: calc(100vh - 70px);
+    background: #f3f4f6;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.event-details-card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.event-details-card h1 {
+    color: #1e1b4b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.event-details-card p {
+    color: #4b5563;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.event-details-info {
+    background: #f5f3ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.event-details-info p {
+    margin: 8px 0;
+}
+
+.ticket-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ticket-section label {
+    font-weight: 600;
+    color: #1e1b4b;
+}
+
+.ticket-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.ticket-section input:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+.ticket-section p {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e1b4b;
+}
+
+.ticket-section button {
+    background: #1e1b4b;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ticket-section button:hover {
+    background: #3730a3;
+}
+
+.ticket-section button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
